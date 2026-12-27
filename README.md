@@ -20,7 +20,7 @@ The repository includes 24 lightweight preview files and GitHub indexes of 199 o
 
 ## What you can do
 
-- Search featured wallpapers by name, style or platform; explore 11 source collections below.
+- Search featured wallpapers by name, style or platform; explore 12 source collections below.
 - Save favorites locally in your browser (no account required).
 - Share a filtered search using the URL fragment when hosted.
 - Open an original image or inspect its exact upstream source.
@@ -38,6 +38,7 @@ The repository includes 24 lightweight preview files and GitHub indexes of 199 o
 | Linux distros | [Distro-wallpapers](https://github.com/LinuxKits/Distro-wallpapers) | Artwork organized by Linux distribution |
 | OS wallpapers | [OS Wallpapers](https://github.com/Tcode-Motion/os-wallpapers) | A desktop-oriented operating-system collection |
 | elementary OS | [elementary/wallpapers](https://github.com/elementary/wallpapers) | Wallpapers from elementary OS |
+| Xmas Backgrounds | [xmasbackgrounds.com](https://xmasbackgrounds.com/) | Widescreen Christmas and winter backgrounds for video calls, plus short animated loops |
 
 ## Mobile
 
@@ -60,7 +61,7 @@ Download the original image to your device first. Menu names may vary by OS vers
 
 ## Credits & rights
 
-This directory links to third-party repositories. Each source retains its own terms. A repository license may cover code without granting rights to every image; check the original artist and license for each image before redistribution, modification, or commercial use. The orangci collection states that its maintainer did not create the wallpapers and edited some of them. If a creator or rights holder wants a link corrected or removed, please open an issue.
+This directory links to third-party collections. Each source retains its own terms. A repository license may cover code without granting rights to every image; check the original artist and license for each image before redistribution, modification, or commercial use. The orangci collection states that its maintainer did not create the wallpapers and edited some of them. If a creator or rights holder wants a link corrected or removed, please open an issue.
 
 ## Contributing
 
